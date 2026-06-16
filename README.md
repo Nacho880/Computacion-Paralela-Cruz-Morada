@@ -8,8 +8,6 @@
 - [Camilo Moya]
 - [Ignacio Ortega]
 
-**Repositorio:** [URL del repositorio]
-
 ---
 
 ## Descripción
